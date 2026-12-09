@@ -29,7 +29,7 @@ class _LoginPageState extends State<LoginPage> {
     super.dispose();
   }
 
-  // Checks whether the entered username and password match a demo account.
+  // Checks whether the entered username and password matches one of the demo accounts.
   void _login() {
     final username = _usernameController.text.trim();
     final password = _passwordController.text;
